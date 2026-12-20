@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #06080d;
+  color: #e2e8f0;
+  font-feature-settings: "tnum" on, "lnum" on;
+}
+
+.terminal-panel {
+  background: #0e131b;
+  border: 1px solid #1e293b;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.03);
+}
+
+.terminal-panel-glow {
+  background: #0e131b;
+  border: 1px solid rgba(0, 255, 135, 0.28);
+  box-shadow: 0 0 22px rgba(0, 255, 135, 0.08);
+}
+
+.terminal-grid-bg {
+  background-image: linear-gradient(to right, rgba(30, 41, 59, 0.22) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 41, 59, 0.22) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
